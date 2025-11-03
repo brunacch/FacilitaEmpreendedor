@@ -1,0 +1,15 @@
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: linear-gradient(135deg,#1e3a8a 0%, #1e40af 100%);
+  color: #fff;
+}
+.site-nav {
+  max-width: 1100px; margin: 0 auto; padding: 12px 20px;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.site-nav .logo { font-weight: 700; }
+.site-nav .nav-links { list-style: none; display: flex; gap: 16px; margin: 0; padding: 0; }
+.site-nav .nav-links a { color: #fff; text-decoration: none; }
+.site-nav .nav-cta {
+  background: #fff; color: #0f172a; padding: 8px 12px; border-radius: 10px;
+}
